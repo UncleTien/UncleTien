@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="142" viewBox="0 0 750 142" role="img" aria-labelledby="title">
+  <title id="title">Handover Defect Hub workflow</title>
+  <rect width="750" height="142" rx="13" fill="#fff2df"/>
+  <g fill="none" stroke="#97552c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M194 44h112m-6-5 6 5-6 5M444 44h112m-6-5 6 5-6 5"/>
+    <g transform="translate(125 44)"><path d="M-13-17H5l9 9v25h-27zM4-17v10h10M-6 0h13m-13 7h13"/></g>
+    <g transform="translate(375 44)"><rect x="-14" y="-16" width="28" height="32" rx="3"/><path d="M-8-8h16M-8 0h16M-8 8h16"/></g>
+    <g transform="translate(625 44)"><rect x="-16" y="-12" width="32" height="24" rx="3"/><path d="M-15-4h30M-15 4h30M-5-11v22m10-22v22"/></g>
+  </g>
+  <g text-anchor="middle" font-family="'Avenir Next', 'Segoe UI', sans-serif" fill="#512d20">
+    <text x="125" y="89" font-size="24" font-weight="650">Handover PDF</text>
+    <text x="125" y="114" font-size="16">Text parsing or OCR</text>
+    <text x="375" y="89" font-size="24" font-weight="650">Review records</text>
+    <text x="375" y="114" font-size="16">Approve extracted items</text>
+    <text x="625" y="89" font-size="24" font-weight="650">Export to Excel</text>
+    <text x="625" y="114" font-size="16">Approved records</text>
+  </g>
+</svg>
