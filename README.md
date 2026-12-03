@@ -2,32 +2,18 @@
 
 ![AI Engineering: data, models, evaluation, and deployment.](assets/profile-cover.svg)
 
-I build AI systems in Python, from preparing data and integrating models to evaluating their outputs and building applications people can use.
+## About me
 
-[Selected projects](#selected-projects) · [What I work on](#what-i-work-on) · [All repositories](https://github.com/UncleTien?tab=repositories)
+I build AI systems in Python, from preparing data and integrating models to evaluating their outputs and building applications people can use. I enjoy working on Vietnamese-language problems, especially when test cases and user feedback can help improve the system.
 
-## Selected projects
+## Areas of interest
 
-### [RAG-Legal](https://github.com/UncleTien/RAG-Legal)
+- **Data and retrieval.** Preparing documents and building retrieval pipelines that give language models relevant context.
+- **Models and evaluation.** Exploring speech recognition and language models, then testing where their outputs break down.
+- **Applied AI.** Connecting models to APIs and interfaces where people can review and use the results.
 
-![RAG-Legal pipeline: Vietnamese documents become indexed passages. A question retrieves context for a local model.](assets/rag-legal.svg)
+## Tools I use
 
-A local retrieval prototype for Vietnamese legal documents. It ingests PDF, DOCX, and TXT files, indexes their passages, and uses retrieved context to answer questions through Ollama. **Python · RAG · Ollama**
+Python and PyTorch for experiments, ONNX for inference, and FastAPI, Streamlit, and Docker for applications.
 
-### [AI Travel Assistant](https://github.com/UncleTien/AI-Agent-Travel-Assistant)
-
-![AI Travel Assistant pipeline: A trip brief goes from a React interface to FastAPI, then returns as an itinerary.](assets/travel-assistant.svg)
-
-A trip-planning prototype that turns a short natural-language brief into an itinerary. The React interface talks to a FastAPI backend that supports OpenAI and local Ollama models. **React · FastAPI · Docker Compose**
-
-### [Handover Defect Hub](https://github.com/UncleTien/handover-defect-hub-demo)
-
-![Handover Defect Hub pipeline: A PDF is parsed, its extracted records are reviewed, and approved records are exported to Excel.](assets/handover-hub.svg)
-
-A Streamlit demo for extracting defect records from handover PDFs. It reads digital text or uses OCR, queues the extracted records for review, and exports approved records to Excel. **Streamlit · OCR · PostgreSQL**
-
-## What I work on
-
-- **Vietnamese speech.** I’m exploring how speech models handle Vietnamese with English terms mixed into the same sentence.
-- **Document retrieval.** I experiment with turning long documents into passages a model can retrieve and use.
-- **Review workflows.** I build interfaces where people can inspect model output before they use it downstream.
+[Browse my repositories](https://github.com/UncleTien?tab=repositories)
