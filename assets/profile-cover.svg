@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img" aria-labelledby="title description">
+  <title id="title">AI systems in Python</title>
+  <desc id="description">A diagram on a cobalt background connects a speech waveform, a retrieval network, and an application window.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 32V0H32" fill="none" stroke="#7691e0" stroke-opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect width="1040" height="340" rx="22" fill="#192e71"/>
+  <rect x="422" y="26" width="592" height="288" rx="12" fill="#233b87"/>
+  <rect x="422" y="26" width="592" height="288" rx="12" fill="url(#grid)"/>
+  <path d="M45 68h83m-83 7h50" stroke="#9adaf0" fill="none" stroke-width="2"/>
+  <g font-family="'Avenir Next','Segoe UI',sans-serif">
+    <text x="44" y="153" fill="#f5f8ff" font-size="65" font-weight="700" letter-spacing="-2">AI systems</text>
+    <text x="45" y="226" fill="#d4ecb8" font-size="65" font-weight="700" letter-spacing="-2">in Python</text>
+  </g>
+  <g stroke="#8399df" stroke-width="1.5" fill="none">
+    <path d="M571 147h85m103 0h76" stroke-dasharray="4 5"/>
+    <circle cx="611" cy="147" r="4" fill="#233b87"/><circle cx="799" cy="147" r="4" fill="#233b87"/>
+    <path d="M484 212h80m104 0h78m104 0h88"/>
+  </g>
+  <path d="M460 147h16l7-13 8 24 9-44 10 62 10-53 11 35 10-20 7 12h16" fill="none" stroke="#a7eaff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#233b87" stroke="#c6cef9" stroke-width="2.5">
+    <path d="m669 119 41 29m-43 24 43-24m0 0 43-29m-43 29 43 24" fill="none"/>
+    <circle cx="666" cy="117" r="8"/><circle cx="666" cy="176" r="8"/><circle cx="710" cy="148" r="12" fill="#d4ecb8" stroke="#d4ecb8"/><circle cx="756" cy="117" r="8"/><circle cx="756" cy="176" r="8"/>
+    <rect x="839" y="106" width="110" height="82" rx="9" fill="#243b78" stroke="#a7eaff"/>
+    <path d="M840 126h109M871 128v59m12-43h51m-51 13h39m-39 13h29" fill="none" stroke="#a7eaff"/>
+  </g>
+  <g font-family="'Avenir Next','Segoe UI',sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#f5f8ff">
+    <text x="524" y="254">Speech</text>
+    <text x="707" y="254">Retrieval</text>
+    <text x="894" y="254">Apps</text>
+  </g>
+</svg>
