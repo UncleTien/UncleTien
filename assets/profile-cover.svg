@@ -1,48 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="340" viewBox="0 0 1040 340" role="img" aria-labelledby="title description">
-  <title id="title">AI systems in Python</title>
-  <desc id="description">A diagram on a cobalt background connects a speech waveform, a retrieval network, and an application window.</desc>
-  <style>
-    .signal-sweep { opacity: 0; }
-    @media (prefers-reduced-motion: no-preference) {
-      .signal-sweep { animation: sweep 2.5s ease-out 1; }
-    }
-    @keyframes sweep {
-      0% { opacity: 0; transform: translateX(0); }
-      20% { opacity: .9; }
-      75% { opacity: .65; }
-      100% { opacity: 0; transform: translateX(443px); }
-    }
-  </style>
+  <title id="title">AI Engineering</title>
+  <desc id="description">A blueprint of the AI engineering lifecycle: data, models, evaluation, and deployment.</desc>
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M0 32V0H32" fill="none" stroke="#7691e0" stroke-opacity=".35"/>
     </pattern>
+    <marker id="arrow" refX="6" refY="3" markerWidth="7" markerHeight="7" orient="auto" viewBox="0 0 7 6">
+      <path d="m0 0 7 3-7 3Z" fill="#90a7ed"/>
+    </marker>
   </defs>
   <rect width="1040" height="340" rx="22" fill="#192e71"/>
-  <rect x="422" y="26" width="592" height="288" rx="12" fill="#233b87"/>
-  <rect x="422" y="26" width="592" height="288" rx="12" fill="url(#grid)"/>
-  <path d="M45 68h83m-83 7h50" stroke="#9adaf0" fill="none" stroke-width="2"/>
+  <rect x="486" y="26" width="528" height="288" rx="12" fill="#233b87"/>
+  <rect x="486" y="26" width="528" height="288" rx="12" fill="url(#grid)"/>
+  <path d="M48 68h83m-83 7h50" fill="none" stroke="#9adaf0" stroke-width="2"/>
   <g font-family="'Avenir Next','Segoe UI',sans-serif">
-    <text x="44" y="153" fill="#f5f8ff" font-size="65" font-weight="700" letter-spacing="-2">AI systems</text>
-    <text x="45" y="226" fill="#d4ecb8" font-size="65" font-weight="700" letter-spacing="-2">in Python</text>
-    <text x="49" y="277" fill="#b9caf1" font-size="21">Tiếng Việt và dữ liệu thực tế</text>
+    <text x="42" y="150" fill="#f5f8ff" font-size="72" font-weight="700" letter-spacing="-2">AI</text>
+    <text x="43" y="223" fill="#d4ecb8" font-size="68" font-weight="700" letter-spacing="-2">Engineering</text>
+    <text x="48" y="274" fill="#d1ddff" font-size="23">Từ dữ liệu đến hệ thống AI</text>
   </g>
-  <g stroke="#8399df" stroke-width="1.5" fill="none">
-    <path d="M571 147h85m103 0h76" stroke-dasharray="4 5"/>
-    <circle cx="611" cy="147" r="4" fill="#233b87"/><circle cx="799" cy="147" r="4" fill="#233b87"/>
-    <path d="M484 212h80m104 0h78m104 0h88"/>
+  <g fill="none" stroke="#90a7ed" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M740 103h20"/>
+    <path d="M879 153v16H626v16"/>
+    <path d="M740 237h20"/>
   </g>
-  <circle class="signal-sweep" cx="477" cy="147" r="5" fill="#dbefab"/>
-  <path d="M460 147h16l7-13 8 24 9-44 10 62 10-53 11 35 10-20 7 12h16" fill="none" stroke="#a7eaff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <g fill="#233b87" stroke="#c6cef9" stroke-width="2.5">
-    <path d="m669 119 41 29m-43 24 43-24m0 0 43-29m-43 29 43 24" fill="none"/>
-    <circle cx="666" cy="117" r="8"/><circle cx="666" cy="176" r="8"/><circle cx="710" cy="148" r="12" fill="#d4ecb8" stroke="#d4ecb8"/><circle cx="756" cy="117" r="8"/><circle cx="756" cy="176" r="8"/>
-    <rect x="839" y="106" width="110" height="82" rx="9" fill="#243b78" stroke="#a7eaff"/>
-    <path d="M840 126h109M871 128v59m12-43h51m-51 13h39m-39 13h29" fill="none" stroke="#a7eaff"/>
+  <g fill="#233b87" stroke="#8399df" stroke-width="1.5">
+    <rect x="511" y="52" width="229" height="101" rx="11"/>
+    <rect x="760" y="52" width="229" height="101" rx="11"/>
+    <rect x="511" y="185" width="229" height="103" rx="11"/>
+    <rect x="760" y="185" width="229" height="103" rx="11"/>
   </g>
-  <g font-family="'Avenir Next','Segoe UI',sans-serif" font-size="25" font-weight="600" text-anchor="middle" fill="#f5f8ff">
-    <text x="524" y="254">Speech</text>
-    <text x="707" y="254">Retrieval</text>
-    <text x="894" y="254">Apps</text>
+  <g fill="none" stroke="#a7eaff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(551 101)"><ellipse cy="-12" rx="15" ry="5"/><path d="M-15-12v24c0 7 30 7 30 0v-24M-15 0c0 7 30 7 30 0"/></g>
+    <g transform="translate(801 101)"><path d="M-10-10-3-3m6 6 7 7m0-20-7 7m-6 6-7 7"/><circle r="5" fill="#d4ecb8" stroke="#d4ecb8"/><circle cx="-13" cy="-13" r="4"/><circle cx="13" cy="-13" r="4"/><circle cx="-13" cy="13" r="4"/><circle cx="13" cy="13" r="4"/></g>
+    <g transform="translate(551 236)"><path d="M-15-14v28h30M-9 7l9-9 6 4 8-12"/><path d="M9-10h5v5"/></g>
+    <g transform="translate(801 236)"><rect x="-16" y="-13" width="32" height="26" rx="4"/><path d="M-15-6h30M-8 1l-4 4 4 4M8 1l4 4-4 4"/></g>
+  </g>
+  <g font-family="'Avenir Next','Segoe UI',sans-serif" font-size="26" font-weight="650" fill="#f5f8ff">
+    <text x="585" y="112">Data</text>
+    <text x="835" y="112">Models</text>
+    <text x="585" y="246">Evaluation</text>
+    <text x="832" y="246" font-size="23">Deployment</text>
   </g>
 </svg>

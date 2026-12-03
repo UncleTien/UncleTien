@@ -1,8 +1,8 @@
 # UncleTien
 
-![AI systems in Python. A speech waveform, a retrieval network, and an application window illustrate the three areas I work on.](assets/profile-cover.svg)
+![AI Engineering: data, models, evaluation, and deployment.](assets/profile-cover.svg)
 
-I build AI tools for Vietnamese speech and documents. I’m interested in what happens after a model returns an answer: how to check it, connect it to a workflow, and make the result easy to review.
+I build AI systems in Python, from preparing data and integrating models to evaluating their outputs and building applications people can use.
 
 [Selected projects](#selected-projects) · [What I work on](#what-i-work-on) · [All repositories](https://github.com/UncleTien?tab=repositories)
 
