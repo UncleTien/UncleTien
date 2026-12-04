@@ -1,5 +1,3 @@
-# UncleTien
-
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/hero.png">
   <img src="assets/retro/hero.gif" width="1056" alt="UNCLETIEN — BREAK THE LIMIT. Pixel mountain sunset with golden energy.">
