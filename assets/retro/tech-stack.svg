@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="42" viewBox="0 0 420 42" role="img" aria-labelledby="title">
+<title id="title">Tech Stack</title>
+<style>@media(prefers-reduced-motion:no-preference){.spark{animation:run 8s linear infinite}}@keyframes run{from{transform:translateX(-60px)}to{transform:translateX(900px)}}</style>
+<defs><clipPath id="rail"><path d="M2 35h896v4H2z"/></clipPath></defs>
+<path d="M4 8h7V2h354l-21 30H4z" fill="#181818"/>
+<path d="M6 10h7V4h347l-18 26H6z" fill="#38BDF8" stroke="#FFF1D6" stroke-width="2"/>
+<path d="M14 12h4V8h22v17H14z" fill="#10152D"/>
+<text x="19" y="22" fill="#FFF1D6" font-size="14" font-family="sans-serif">⚙</text>
+<text x="48" y="24" font-family="Arial Black,Arial,sans-serif" font-size="21" font-style="italic" font-weight="900" fill="#10152D">Tech Stack</text>
+<path d="M369 4h8l-18 26h-8zM383 4h4l-18 26h-4z" fill="#38BDF8"/>
+<path d="M4 36h892" stroke="#38BDF8" stroke-width="2"/>
+<g clip-path="url(#rail)"><path class="spark" d="M0 37h44m8 0h8" stroke="#FFF1D6" stroke-width="3"/></g>
+</svg>

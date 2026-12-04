@@ -2,12 +2,12 @@
   <title id="title">LangSmith, Langfuse</title>
   <g font-family="'Avenir Next','Segoe UI',sans-serif">
   <g transform="translate(1 1)">
-    <rect width="107" height="37" rx="7" fill="#141E2C" stroke="#394962"/>
-    <text x="13" y="24" fill="#E2E8F0" font-size="16" font-weight="650">LangSmith</text>
+    <rect width="107" height="37" rx="0" fill="#10152D" stroke="#FFD52E"/>
+    <text x="13" y="24" fill="#FFF1D6" font-size="16" font-weight="650">LangSmith</text>
   </g>
   <g transform="translate(117 1)">
-    <rect width="98" height="37" rx="7" fill="#141E2C" stroke="#394962"/>
-    <text x="13" y="24" fill="#E2E8F0" font-size="16" font-weight="650">Langfuse</text>
+    <rect width="98" height="37" rx="0" fill="#10152D" stroke="#FFD52E"/>
+    <text x="13" y="24" fill="#FFF1D6" font-size="16" font-weight="650">Langfuse</text>
   </g>
   </g>
 </svg>

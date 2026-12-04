@@ -17,10 +17,10 @@ from urllib.request import Request, urlopen
 USER = "UncleTien"
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "analytics"
-INK = "#E2E8F0"
-MUTED = "#B4C1D5"
-LEVELS = ("#222D40", "#334EA3", "#587BFF", "#F85B1A", "#FFCB45")
-PALETTE = ("#6B8AFF", "#FFCB45", "#F85B1A", "#91DFE6", "#AA97FF", "#8294AC")
+INK = "#FFF1D6"
+MUTED = "#C4C7E5"
+LEVELS = ("#222D40", "#2845E8", "#38BDF8", "#FF641E", "#FFD52E")
+PALETTE = ("#7791FF", "#FFD52E", "#FF641E", "#38BDF8", "#B783FF", "#8294AC")
 
 
 class Calendar(HTMLParser):
@@ -137,10 +137,10 @@ def panel(title, detail, height, children, *, style="", width=900):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">
 <title id="title">{escape(title)}</title><desc id="desc">{escape(detail)}</desc>
 {style}
-<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="19" fill="#0D1117" stroke="#34445F" stroke-width="2"/>
-<path d="M29 25h31m8 0h5" stroke="#F85B1A" stroke-width="3" stroke-linecap="round"/>
-<g font-family="'Avenir Next','Segoe UI',sans-serif">
-{text(28, 66, title, size=31, weight=700)}
+<rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="0" fill="#10152D" stroke="#FFD52E" stroke-width="3"/>
+<path d="M28 23h37m6 0h6" stroke="#38BDF8" stroke-width="4" stroke-linecap="square"/>
+<g font-family="'Arial',sans-serif">
+{text(28, 66, title, size=31, weight=900)}
 {"".join(children)}
 </g>
 </svg>\n"""
@@ -214,7 +214,7 @@ def languages_svg(counts):
         largest.append(("Other", remaining))
     detail = "; ".join(f"{label} {count / total:.1%}" for label, count in largest)
     values = [text(28, 94, "By GitHub Linguist bytes in original public repositories", size=17, color=MUTED)]
-    values.append('<defs><clipPath id="meter"><rect x="28" y="115" width="844" height="24" rx="8"/></clipPath></defs>')
+    values.append('<defs><clipPath id="meter"><rect x="28" y="115" width="844" height="24" rx="0"/></clipPath></defs>')
     offset = 28.0
     for idx, (label, count) in enumerate(largest):
         width = 844 * count / total
@@ -253,7 +253,7 @@ def activity_svg(records):
     for day, (count, level) in records:
         week, row = divmod((day - start).days, 7)
         x, y = 32 + week * 15.65, 132 + row * 15
-        values.append(f'<rect x="{x:.2f}" y="{y}" width="12" height="12" rx="2" fill="{LEVELS[level]}">'
+        values.append(f'<rect x="{x:.2f}" y="{y}" width="12" height="12" rx="0" fill="{LEVELS[level]}">'
                       f'<title>{day.isoformat()}: {count} contributions</title></rect>')
         if (day == first or day.day == 1) and week - last_month_week >= 3 and x < 845:
             values.append(text(f"{x:.2f}", 120, day.strftime("%b"), size=14, color=MUTED))
@@ -262,7 +262,7 @@ def activity_svg(records):
                   'fill="url(#sweep)" opacity="0"/></g>')
     values.append(text(32, 269, "Less activity", size=16, color=MUTED))
     for index, color in enumerate(LEVELS):
-        values.append(f'<rect x="{140 + index * 17}" y="256" width="12" height="12" rx="2" fill="{color}"/>')
+        values.append(f'<rect x="{140 + index * 17}" y="256" width="12" height="12" rx="0" fill="{color}"/>')
     values.append(text(234, 269, "More activity", size=16, color=MUTED))
     return panel("Contribution activity", detail, 292, values, style=style)
 
