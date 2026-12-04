@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/hero.png">
-  <img src="assets/retro/hero.gif" width="1056" alt="UNCLETIEN — BREAK THE LIMIT. Pixel mountain sunset with golden energy.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/hero-dragon.png">
+  <img src="assets/retro/hero-dragon.gif" width="1056" alt="UNCLETIEN — BREAK THE LIMIT. Pixel mountain sunset with Shenron weaving through the logo and Ultra Instinct Goku.">
 </picture>
 
 I build AI systems in Python, from preparing data and integrating models to evaluating their outputs and building applications people can use.
