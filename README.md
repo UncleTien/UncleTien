@@ -20,10 +20,10 @@ I’m an AI engineer who enjoys taking an idea from the first sketch to a workin
 
 <h2 id="featured-projects"><img src="assets/retro/featured-projects.svg" width="420" alt="Featured Projects"></h2>
 
-| [Handover Defect Hub](https://github.com/UncleTien/handover-defect-hub-demo) | [RAG-Legal](https://github.com/UncleTien/RAG-Legal) | [AI Travel Assistant](https://github.com/UncleTien/AI-Agent-Travel-Assistant) |
+| [Handover Defect Hub](https://github.com/UncleTien/handover-defect-hub-demo) | [RAG-Legal](https://github.com/UncleTien/RAG-Legal) | [Vietnamese–English ASR Research](https://github.com/UncleTien/Vietnamese-English-CodeSwitching-ASR) |
 | --- | --- | --- |
-| <img src="assets/retro/handover.png" width="100%" alt="Pixel industrial landscape at sunset, an identity illustration for Handover Defect Hub"> | <img src="assets/retro/legal.png" width="100%" alt="Pixel knowledge archive with a glowing book, an identity illustration for RAG-Legal"> | <img src="assets/retro/travel.png" width="100%" alt="Pixel island adventure, an identity illustration for AI Travel Assistant"> |
-| Extracts handover PDF records for review and Excel export.<br><br>Python · Streamlit · PostgreSQL · Tesseract · Docker Compose<br><br>Three [export tests](https://github.com/UncleTien/handover-defect-hub-demo/blob/32e2966/tests/test_report.py) passed. | Vietnamese legal document Q&A with a runnable local app.<br><br>Python · LangChain · Vector search · Ollama<br><br>Includes a document loader test. | Builds itineraries from natural language with OpenAI or Ollama.<br><br>React · FastAPI · Docker Compose<br><br>[Compose config](https://github.com/UncleTien/AI-Agent-Travel-Assistant/blob/d492168/docker-compose.yml) passed validation. |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/workflows/handover.png"><img src="assets/retro/workflows/handover.gif" width="100%" alt="PDF files → extraction → human review → Excel export."></picture> | <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/workflows/legal.png"><img src="assets/retro/workflows/legal.gif" width="100%" alt="Legal documents → retrieval → AI answer."></picture> | <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/workflows/asr.png"><img src="assets/retro/workflows/asr.gif" width="100%" alt="Speech audio → ASR model → transcript → evaluation. Illustrative workflow."></picture> |
+| Extracts handover PDF records for review and Excel export.<br><br>Python · Streamlit · PostgreSQL · Tesseract · Docker Compose<br><br>Three [export tests](https://github.com/UncleTien/handover-defect-hub-demo/blob/32e2966/tests/test_report.py) passed. | Vietnamese legal document Q&A with a runnable local app.<br><br>Python · LangChain · Vector search · Ollama<br><br>Includes a document loader test. | Studies English keyword recognition in Vietnamese code-switching speech.<br><br>Python · PyTorch · Gipformer 1.5<br><br>[Held-out keyword recall](https://github.com/UncleTien/Vietnamese-English-CodeSwitching-ASR/blob/main/docs/EVALUATION.md) 22.63% → 40.40% (E3). Research in progress. |
 
 <h2 id="github-analytics"><img src="assets/retro/github-analytics.svg" width="420" alt="GitHub Analytics"></h2>
 
@@ -45,4 +45,7 @@ I’m an AI engineer who enjoys taking an idea from the first sketch to a workin
 
 For questions about a project, use its GitHub Issues tab.
 
-![CODE · AI · BUILD · EVOLVE — pixel sunset mountain horizon.](assets/retro/footer.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/retro/footer-swiss.png">
+  <img src="assets/retro/footer-swiss.gif" width="1056" alt="Swiss Alpine sunset with a red train, two companions walking with Caro, and CODE · AI · BUILD · EVOLVE.">
+</picture>
