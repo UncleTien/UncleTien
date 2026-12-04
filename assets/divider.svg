@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="12" viewBox="0 0 1040 12" aria-hidden="true">
+  <defs>
+    <linearGradient id="base" gradientUnits="userSpaceOnUse" x1="0" x2="1040">
+      <stop stop-color="#2454FF" stop-opacity=".18"/>
+      <stop offset=".21" stop-color="#2454FF"/>
+      <stop offset=".52" stop-color="#7A79BB" stop-opacity=".7"/>
+      <stop offset=".76" stop-color="#F85B1A"/>
+      <stop offset=".91" stop-color="#FFCB45"/>
+      <stop offset="1" stop-color="#FFCB45" stop-opacity=".18"/>
+    </linearGradient>
+    <linearGradient id="flare" gradientUnits="userSpaceOnUse" x1="0" x2="175">
+      <stop stop-color="#2454FF" stop-opacity="0"/>
+      <stop offset=".46" stop-color="#8EA5FF" stop-opacity=".65"/>
+      <stop offset=".78" stop-color="#FFF3BF"/>
+      <stop offset="1" stop-color="#F85B1A" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="track" maskUnits="userSpaceOnUse" x="0" y="0" width="1040" height="12">
+      <path d="M2 8h460l5-4h106l5 4h460" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <style>
+    .flare { animation: travel 9s linear infinite; }
+    @keyframes travel {
+      0% { transform: translateX(-175px); }
+      75%, 100% { transform: translateX(1040px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .flare { display: none; animation: none; }
+    }
+  </style>
+  <path d="M2 8h460l5-4h106l5 4h460" fill="none" stroke="url(#base)" stroke-width="2" stroke-linecap="round"/>
+  <g mask="url(#track)">
+    <rect class="flare" width="175" height="12" fill="url(#flare)"/>
+  </g>
+</svg>

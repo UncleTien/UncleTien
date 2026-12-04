@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="100" viewBox="0 0 288 100" role="img" aria-labelledby="title">
+  <title id="title">Document extraction and spreadsheet export</title>
+  <defs>
+    <radialGradient id="light" cx=".51" cy=".46" r=".65">
+      <stop stop-color="#592911"/><stop offset="1" stop-color="#0D1117"/>
+    </radialGradient>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M14 0H0v14" fill="none" stroke="#FF905C" stroke-opacity=".15"/>
+    </pattern>
+    <linearGradient id="line"><stop stop-color="#F85B1A" stop-opacity="0"/><stop offset=".52" stop-color="#FFCB45"/><stop offset="1" stop-color="#F85B1A" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="288" height="100" rx="10" fill="url(#light)"/>
+  <rect x="1" y="1" width="286" height="98" rx="9" fill="url(#grid)" stroke="#A9512B"/>
+  <path d="M10 82h48l20-20h134l21-21h45M10 93h83l16-16h119l17-17h33" fill="none" stroke="url(#line)" opacity=".56"/>
+  <path d="M109 49h62m-8-8 8 8-8 8" fill="none" stroke="#FFCB45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M61 23h30l13 13v38H61z" fill="#1B1515" stroke="#FF8B5D" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M91 23v13h13M70 44h21m-21 10h16m-16 10h21" fill="none" stroke="#FFB07D" stroke-width="2" stroke-linecap="round"/>
+  <rect x="181" y="26" width="49" height="47" rx="5" fill="#1B1515" stroke="#FF8B5D" stroke-width="2"/>
+  <path d="M182 39h47m-47 11h47m-47 11h47m-32-22v33m16-33v33" stroke="#CD8056" fill="none"/>
+  <path d="M197 50h16v11h-16z" fill="#FFCB45" opacity=".85"/>
+</svg>

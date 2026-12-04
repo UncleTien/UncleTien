@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="365" viewBox="0 0 1040 365" role="img" aria-labelledby="title desc">
+  <title id="title">UncleTien — AI Engineering</title>
+  <desc id="desc">Beyond Limits. Always Evolving. Orange and gold energy gathers around a geometric core above a blue field, then expands across a dark technical grid.</desc>
+  <style>
+    .typing, .shockwave, .ring-sweep, .embers { opacity: 0; }
+    .aura, .charge-core, .shockwave { transform-box: fill-box; }
+    .aura { transform-origin: center bottom; }
+    .charge-core, .shockwave { transform-origin: center; }
+    @media (prefers-reduced-motion: no-preference) {
+      .trail { animation: travel 6.4s linear infinite; }
+      .trail-secondary { animation: travel 6.4s linear -1.1s infinite; }
+      .typing { opacity: 1; animation: type 1.55s steps(30, end) .16s 1 both; }
+      .spark { animation: glint 6.4s ease-in-out infinite; }
+      .aura { animation: surge 6.4s ease-in-out infinite; }
+      .charge-core { animation: charge 6.4s ease-in-out infinite; }
+      .shockwave { animation: release 6.4s ease-out infinite; }
+      .ring-sweep { animation: orbit 6.4s ease-out infinite; }
+      .embers { animation: lift 6.4s ease-out infinite; }
+    }
+    @keyframes travel {
+      0% { stroke-dashoffset: 85; opacity: 0; }
+      12% { opacity: .92; }
+      55% { opacity: .92; }
+      72%, 100% { stroke-dashoffset: -1000; opacity: 0; }
+    }
+    @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+    @keyframes glint {
+      0%, 100% { opacity: .5; transform: translateY(5px); }
+      51% { opacity: .96; transform: translateY(-9px); }
+      78% { opacity: .3; transform: translateY(-22px); }
+    }
+    @keyframes surge {
+      0%, 100% { opacity: .76; transform: scaleY(.88); }
+      53% { opacity: 1; transform: scaleY(1.08); }
+      80% { opacity: .76; transform: scaleY(.99); }
+    }
+    @keyframes charge {
+      0%, 100% { opacity: .74; transform: scale(.86); }
+      48% { opacity: 1; transform: scale(1); }
+      62% { opacity: .94; transform: scale(1.1); }
+    }
+    @keyframes release {
+      0%, 44% { opacity: 0; transform: scale(.48); }
+      54% { opacity: .7; }
+      85%, 100% { opacity: 0; transform: scale(1.55); }
+    }
+    @keyframes orbit {
+      0%, 43% { stroke-dashoffset: 0; opacity: 0; }
+      54% { opacity: .8; }
+      85%, 100% { stroke-dashoffset: -660; opacity: 0; }
+    }
+    @keyframes lift {
+      0%, 40% { transform: translateY(10px); opacity: 0; }
+      55% { opacity: .8; }
+      84%, 100% { transform: translateY(-44px); opacity: 0; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="edge" x1="0" x2="1" y1="1" y2="0">
+      <stop stop-color="#2454FF"/><stop offset=".54" stop-color="#293344"/><stop offset="1" stop-color="#F85B1A"/>
+    </linearGradient>
+    <linearGradient id="energy" x1="0" x2="1" y1="1" y2="0">
+      <stop stop-color="#2454FF"/><stop offset=".28" stop-color="#527CFF"/><stop offset=".66" stop-color="#F85B1A"/><stop offset="1" stop-color="#FFCB45"/>
+    </linearGradient>
+    <radialGradient id="warm">
+      <stop stop-color="#F85B1A" stop-opacity=".22"/><stop offset="1" stop-color="#F85B1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool">
+      <stop stop-color="#2454FF" stop-opacity=".26"/><stop offset="1" stop-color="#2454FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aura-edge" x1="0" x2="0" y1="1" y2="0">
+      <stop stop-color="#2454FF"/><stop offset=".31" stop-color="#F85B1A"/>
+      <stop offset=".74" stop-color="#FFCB45"/><stop offset="1" stop-color="#FFE9A9" stop-opacity=".5"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop stop-color="#FFF6CD"/><stop offset=".16" stop-color="#FFCB45" stop-opacity=".95"/>
+      <stop offset=".38" stop-color="#F85B1A" stop-opacity=".54"/><stop offset=".77" stop-color="#F85B1A" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#F85B1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura-mist-warm" cx=".5" cy=".89" r=".79">
+      <stop stop-color="#FFCB45" stop-opacity=".64"/>
+      <stop offset=".34" stop-color="#F85B1A" stop-opacity=".50"/>
+      <stop offset=".70" stop-color="#FF9D30" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#FFCB45" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aura-mist-cool" x1="0" x2="0" y1="1" y2="0">
+      <stop stop-color="#2454FF" stop-opacity=".55"/>
+      <stop offset=".58" stop-color="#5F7DFF" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#FFCB45" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="aura-feather" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#A4B6EC" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="panel"><rect x="2" y="2" width="1036" height="361" rx="23"/></clipPath>
+  </defs>
+  <rect x="1.5" y="1.5" width="1037" height="362" rx="24" fill="#0D1117" stroke="url(#edge)" stroke-width="3"/>
+  <g clip-path="url(#panel)">
+    <ellipse cx="888" cy="93" rx="302" ry="227" fill="url(#warm)"/>
+    <ellipse cx="684" cy="288" rx="293" ry="205" fill="url(#cool)"/>
+    <path d="M528 52h462v261H528z" fill="url(#grid)"/>
+    <path d="M528 88V52h36m390 0h36v36m0 189v36h-36m-390 0h-36v-36" fill="none" stroke="#7184AD" stroke-opacity=".62" stroke-width="1.5"/>
+    <g fill="none" stroke="#728BBB">
+      <ellipse cx="781" cy="246" rx="164" ry="52" stroke-width="1.4" opacity=".37"/>
+      <ellipse cx="781" cy="246" rx="205" ry="71" stroke-dasharray="5 9" opacity=".44"/>
+      <path d="M781 55v245m-203-55h406" stroke-dasharray="2 10" opacity=".44"/>
+      <ellipse cx="781" cy="245" rx="117" ry="36" stroke="#617EF3" stroke-width="2" opacity=".55"/>
+      <ellipse class="shockwave" cx="781" cy="245" rx="120" ry="46" stroke="#FFCB45" stroke-width="3"/>
+      <path class="ring-sweep" d="M664 245a117 36 0 1 1 234 0a117 36 0 1 1-234 0"
+            pathLength="1000" stroke="#8BA6FF" stroke-width="3.5" stroke-dasharray="99 1000" stroke-linecap="round"/>
+    </g>
+    <g class="aura" fill="none" stroke="url(#aura-edge)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M668 265C625 236 645 169 658 152c4 27 23 53 42 59-13-56 6-91 38-124-1 22 12 42 21 51 7-25 32-59 43-68 17 33 34 70 15 105 23-21 54-42 69-50 6 32-22 81-33 90 21-9 46-20 61-33-8 44-19 64-47 85-63 28-137 24-199-2Z"
+            fill="url(#aura-mist-warm)" stroke="none" filter="url(#aura-feather)"/>
+      <path d="M651 255c15-33 20-58 18-79 22 13 37 40 61 48 16-22 24-49 29-75 25 12 28 50 46 65 28-4 58-17 79-30-12 39-39 68-78 83-53 17-114 17-155-12Z"
+            fill="url(#aura-mist-cool)" stroke="none" filter="url(#aura-feather)"/>
+      <path d="M682 277 642 254 624 215 638 225 616 168 663 204 651 127 703 178 696 118 717 134 732 63 750 95 781 50 802 98 834 68 831 131 869 108 861 160 905 125 892 195 935 173 913 229 940 227 906 259 868 278"
+            stroke-width="13" opacity=".14"/>
+      <path d="M682 277 642 254 624 215 638 225 616 168 663 204 651 127 703 178 696 118 717 134 732 63 750 95 781 50 802 98 834 68 831 131 869 108 861 160 905 125 892 195 935 173 913 229 940 227 906 259 868 278"
+            stroke-width="2.6" opacity=".64"/>
+      <path d="M718 263 688 231 684 200 715 226 710 183 733 201 745 146 764 175 780 113 799 166 819 137 819 188 847 175 841 221 873 200 857 244 834 266"
+            stroke-width="2.1" opacity=".52"/>
+      <path d="M670 244 648 219m59-68-5-37m154 30 23-35m16 133 19-26m-157-70 12-53"
+            stroke-width="1.9" opacity=".62"/>
+    </g>
+    <g class="charge-core">
+      <ellipse cx="781" cy="220" rx="99" ry="90" fill="url(#core)"/>
+      <path d="M781 206l12 14-12 14-12-14z" fill="#FFF1B8"/>
+      <path d="M781 197v-14m0 60v14m-27-37h-15m69 0h15" stroke="#FFCB45" stroke-width="2" opacity=".76"/>
+    </g>
+    <g fill="none" stroke="url(#energy)" stroke-linecap="round">
+      <path d="M557 277C643 244 695 249 781 220S886 230 979 162" stroke-width="12" opacity=".12"/>
+      <path d="M557 277C643 244 695 249 781 220S886 230 979 162" stroke-width="3.5" opacity=".91"/>
+      <path d="M567 299C662 286 708 220 781 220S894 220 969 95" stroke-width="2.1" opacity=".53"/>
+      <path class="trail" d="M557 277C643 244 695 249 781 220S886 230 979 162" pathLength="1000" stroke="#FFF3B4" stroke-width="5" stroke-dasharray="91 1000" opacity="0"/>
+      <path class="trail-secondary" d="M567 299C662 286 708 220 781 220S894 220 969 95" pathLength="1000" stroke="#A0B7FF" stroke-width="3" stroke-dasharray="58 1000" opacity="0"/>
+    </g>
+    <g class="embers" fill="#FFE2A0">
+      <circle cx="715" cy="196" r="2.6"/><circle cx="810" cy="177" r="2.1"/>
+      <circle cx="851" cy="214" r="2.8"/><circle cx="741" cy="146" r="1.9"/>
+    </g>
+    <g class="spark">
+      <circle cx="650" cy="180" r="3.4" fill="#FFCB45"/><circle cx="678" cy="110" r="2.3" fill="#FFE4A2"/>
+      <circle cx="733" cy="95" r="2.8" fill="#FFCB45"/><circle cx="810" cy="80" r="3.4" fill="#FFCB45"/>
+      <circle cx="853" cy="106" r="3" fill="#F85B1A"/><circle cx="920" cy="148" r="3.2" fill="#FFCB45"/>
+      <circle cx="604" cy="258" r="3.4" fill="#7697FF"/><circle cx="938" cy="268" r="3" fill="#7697FF"/>
+      <path d="M692 197l4-9m104-67 1-11m113 12 6-10m23 91 9-7" stroke="#FFD885" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <path d="M57 71h40" stroke="#F85B1A" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="109" cy="71" r="3.5" fill="#FFCB45"/>
+  <g font-family="'Avenir Next', 'Segoe UI', sans-serif">
+    <text x="53" y="156" fill="#E2E8F0" font-size="88" font-weight="750" letter-spacing="-3">UncleTien</text>
+    <text x="59" y="215" fill="#FFCB45" font-size="41" font-weight="650">AI Engineering</text>
+    <text x="59" y="283" fill="#E2E8F0" font-size="26" font-weight="550">Beyond Limits. Always Evolving.</text>
+    <text class="typing" x="59" y="283" fill="#FFCB45" font-size="26" font-weight="550" aria-hidden="true">Beyond Limits. Always Evolving.</text>
+  </g>
+</svg>

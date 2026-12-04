@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="64" viewBox="0 0 1040 64" role="img" aria-label="Closing energy trail">
+  <defs><linearGradient id="trail"><stop stop-color="#2454FF"/><stop offset=".72" stop-color="#F85B1A"/><stop offset="1" stop-color="#FFCB45"/></linearGradient></defs>
+  <rect x="1" y="1" width="1038" height="62" rx="12" fill="#0D1117" stroke="#313D54" stroke-width="2"/>
+  <path d="M28 46h465c71 0 84-26 151-26h368m-509 33c88 0 97-26 165-26h344" fill="none" stroke="url(#trail)" stroke-width="2.2"/>
+  <circle cx="788" cy="20" r="4" fill="#FFCB45"/><circle cx="392" cy="46" r="3" fill="#5280FF"/>
+</svg>

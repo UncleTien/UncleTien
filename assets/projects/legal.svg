@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="100" viewBox="0 0 288 100" role="img" aria-labelledby="title">
+  <title id="title">Legal passages ranked by relevance to a query</title>
+  <defs>
+    <radialGradient id="light" cx=".48" cy=".46" r=".65">
+      <stop stop-color="#243586"/><stop offset="1" stop-color="#0D1117"/>
+    </radialGradient>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M14 0H0v14" fill="none" stroke="#8EA5FF" stroke-opacity=".19"/>
+    </pattern>
+    <linearGradient id="line"><stop stop-color="#2454FF" stop-opacity="0"/><stop offset=".55" stop-color="#A3BBFF"/><stop offset="1" stop-color="#2454FF" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="288" height="100" rx="10" fill="url(#light)"/>
+  <rect x="1" y="1" width="286" height="98" rx="9" fill="url(#grid)" stroke="#526ECC"/>
+  <path d="M9 20h67l22 22h126l24 24h31M9 83h68l12-12h130l18-18h42" stroke="url(#line)" fill="none" opacity=".6"/>
+  <path d="M90 50h34c20 0 21-24 46-24m-46 24h46m-46 0c20 0 21 24 46 24" fill="none" stroke="#7A95FF" stroke-width="2"/>
+  <rect x="57" y="34" width="45" height="32" rx="7" fill="#111932" stroke="#A3BBFF" stroke-width="2"/>
+  <circle cx="77" cy="48" r="6" fill="none" stroke="#DCEDFF" stroke-width="2"/>
+  <path d="m81 53 5 5" stroke="#DCEDFF" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#131D3A" stroke="#8EA5FF" stroke-width="1.5">
+    <rect x="170" y="18" width="60" height="16" rx="3"/><rect x="170" y="42" width="60" height="16" rx="3" stroke="#C2D6FF"/><rect x="170" y="66" width="60" height="16" rx="3"/>
+  </g>
+  <path d="M180 26h31m-31 24h39m-39 24h23" stroke="#A3BBFF" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="145" cy="50" r="3" fill="#FFCB45"/>
+</svg>
